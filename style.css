@@ -1,0 +1,62 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.page {
+    background: #ffffff;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    border: 2px solid #000;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 2;
+    margin: 15px 0;
+}
+
+.note {
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    font-size: 17px;
+}
+
+.footer div {
+    text-align: center;
+}
+
+.footer span {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.electronic {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 15px;
+}
